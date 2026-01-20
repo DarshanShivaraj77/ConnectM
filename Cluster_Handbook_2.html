@@ -1108,331 +1108,442 @@ details > summary {
 
   <div class="layout-shell">
     <!-- SIDEBAR -->
-    <aside class="sidebar">
-<div class="sidebar-title">Sections</div>
+<aside class="sidebar">
+  <div class="sidebar-title">Sections</div>
 
-<!-- 1. OVERVIEW -->
-<div class="toc-section">
-  <div class="toc-section-label">Overview</div>
-  <ul class="toc-list">
-    <li><a class="toc-link" href="#hero">Home</a></li>
-    <li><a class="toc-link" href="#about-connectm">About ConnectM</a></li>
-  </ul>
-</div>
+  <!-- 1. OVERVIEW -->
+  <details class="toc-section" open>
+    <summary class="toc-section-label">Overview</summary>
+    <ul class="toc-list">
+      <li><a class="toc-link" href="#hero">Home</a></li>
+      <li><a class="toc-link" href="#about-connectm">About ConnectM</a></li>
+    </ul>
+  </details>
 
-<!-- 2. CLUSTER FOUNDATIONS -->
-<div class="toc-section">
-  <div class="toc-section-label">Cluster Foundations</div>
-  <ul class="toc-list">
-    <li><a class="toc-link" href="#cluster_what">What an Instrument Cluster Really Is</a></li>
-    <li><a class="toc-link" href="#cluster-safety">Why Clusters Are Safety-Critical</a></li>
-    <li><a class="toc-link" href="#cluster-building-blocks">Building Blocks & Product Risk</a></li>
-    <li><a class="toc-link" href="#cluster-can-signals">CAN Signals & Mapping</a></li>
-    <li><a class="toc-link" href="#cluster-priority-ui">Priority Logic & UI Behaviour</a></li>
-    <li><a class="toc-link" href="#cluster-hw-sw">HW & SW Architecture Basics</a></li>
-  </ul>
-</div>
+  <!-- 2. CLUSTER FOUNDATIONS -->
+  <details class="toc-section">
+    <summary class="toc-section-label">Cluster Foundations</summary>
+    <ul class="toc-list">
+      <li><a class="toc-link" href="#cluster_what">What an Instrument Cluster Really Is</a></li>
+      <li><a class="toc-link" href="#infotainment-vs-cluster">Why clusters are different from infotainment</a></li>
+      <li><a class="toc-link" href="#cluster-safety">Why Clusters Are Safety-Critical</a></li>
+      <li><a class="toc-link" href="#cluster-building-blocks">Building Blocks & Product Risk</a></li>
+      <li><a class="toc-link" href="#cluster-can-signals">CAN Signals & Mapping</a></li>
+      <li><a class="toc-link" href="#cluster-priority-ui">Priority Logic & UI Behaviour</a></li>
+      <li><a class="toc-link" href="#cluster-hw-sw">HW & SW Architecture Basics</a></li>
+    </ul>
+  </details>
 
-<!-- 3. QUALITY & LIFECYCLE -->
-<div class="toc-section">
-  <div class="toc-section-label">Quality & Lifecycle</div>
-  <ul class="toc-list">
-    <li><a class="toc-link" href="#cluster-testing">Testing & Validation</a></li>
-    <li><a class="toc-link" href="#cluster-compliance">Compliance & AIS-140</a></li>
-    <li><a class="toc-link" href="#cluster-manufacturing">Manufacturing & PDI</a></li>
-    <li><a class="toc-link" href="#cluster-failure-fmea">Failure Modes & FMEA</a></li>
-    <li><a class="toc-link" href="#cluster-lifecycle">Lifecycle Philosophy & Manifesto</a></li>
-  </ul>
-</div>
+  <!-- 3. INSTRUMENT CLUSTER HANDBOOK -->
+  <details class="toc-section">
+    <summary class="toc-section-label">Instrument Cluster Handbook</summary>
+    <ul class="toc-list">
+      <li><a class="toc-link" href="#intro">Instrument Cluster & Architecture Layers</a></li>
+      <li><a class="toc-link" href="#intro-1">Safety Criticality</a></li>
+      <li><a class="toc-link" href="#architecture-1">System Building Blocks</a></li>
+      <li><a class="toc-link" href="#compliance-1">Compliance (India vs EU)</a></li>
+      <li><a class="toc-link" href="#can">CAN Signal Matrix & Mapping</a></li>
+      <li><a class="toc-link" href="#safety">Functional Safety</a></li>
+      <li><a class="toc-link" href="#pdi">Testing & PDI</a></li>
+      <li><a class="toc-link" href="#dfmea-1">DFMEA</a></li>
+      <li><a class="toc-link" href="#trouble">Troubleshooting Guide</a></li>
+      <li><a class="toc-link" href="#advanced-1">OTA & Thermal Management</a></li>
+    </ul>
+  </details>
 
-<!-- 4. TECHNOLOGY & OEM -->
-<div class="toc-section">
-  <div class="toc-section-label">Technology & OEM</div>
-  <ul class="toc-list">
-    <li><a class="toc-link" href="#cluster-display">Display Technologies</a></li>
-    <li><a class="toc-link" href="#cluster-agvu">AGVU-TFT Smart Clusters</a></li>
-    <li><a class="toc-link" href="#cluster-addons">Cluster Add-ons</a></li>
-    <li><a class="toc-link" href="#cluster-oem-vs-supplier">OEM vs Supplier Responsibility</a></li>
-    <li><a class="toc-link" href="#cluster-oem-deps">OEM Integration Inputs</a></li>
-  </ul>
-</div>
-
-<!-- 5. INSTRUMENT CLUSTER HANDBOOK (DEEP DIVE) -->
-<div class="toc-section">
-  <div class="toc-section-label">Instrument Cluster Handbook</div>
-  <ul class="toc-list">
-    <li><a class="toc-link" href="#intro">Instrument Cluster & Architecture Layers</a></li>
-    <li><a class="toc-link" href="#intro-1">Safety Criticality</a></li>
-    <li><a class="toc-link" href="#architecture-1">System Building Blocks</a></li>
-    <li><a class="toc-link" href="#compliance-1">Compliance (India vs EU)</a></li>
-    <li><a class="toc-link" href="#can">CAN Signal Matrix & Mapping</a></li>
-    <li><a class="toc-link" href="#safety">Functional Safety</a></li>
-    <li><a class="toc-link" href="#pdi">Testing & PDI</a></li>
-    <li><a class="toc-link" href="#dfmea-1">DFMEA</a></li>
-    <li><a class="toc-link" href="#trouble">Troubleshooting Guide</a></li>
-    <li><a class="toc-link" href="#advanced-1">OTA & Thermal Management</a></li>
-    <li><a class="toc-link" href="#sim">Interactive Simulator</a></li> 
-    <li><a class="toc-link" href="#sim-1">Unified Instrument Cluster Simulator</a></li> 
-  </ul>
-</div>
-
-<!-- 6. APPENDIX -->
-<div class="toc-section">
-  <div class="toc-section-label">Appendix</div>
-  <ul class="toc-list">
-    <li><a class="toc-link" href="#appendix-A">A – Cluster FMEA</a></li>
-    <li><a class="toc-link" href="#appendix-B">B – CAN Timeout & Fallback</a></li>
-    <li><a class="toc-link" href="#appendix-C">C – OEM Integration Checklist</a></li>
-    <li><a class="toc-link" href="#D">D – Signal Dictionary & DBC-to-UI Mapping</a></li>
-    <li><a class="toc-link" href="#E">E – Boot-Time Budget & Startup Timeline</a></li>
-    <li><a class="toc-link" href="#F">F – Warranty & Field Failure Feedback Loop</a></li>
-    <li><a class="toc-link" href="#G">G – AIS-140 Cluster Compliance Checklist</a></li>
-    <li><a class="toc-link" href="#H">H – DBC Ownership & Change-Control Workflow</a></li>
-    <li><a class="toc-link" href="#I">I – Security & Diagnostics for Instrument Clusters</a></li>
-  </ul>
-</div>
+  <!-- Simulators -->
+  <details class="toc-section">
+    <summary class="toc-section-label">Simulators</summary>
+    <ul class="toc-list">
+      <li><a class="toc-link" href="#sim">Interactive Learning Simulator</a></li>
+      <li><a class="toc-link" href="#sim-1">Failure Cluster Simulator</a></li>
+    </ul>
+  </details>
 
 
-    </aside>
+  <!-- 4. TECHNOLOGY & OEM -->
+  <details class="toc-section">
+    <summary class="toc-section-label">Technology & OEM</summary>
+    <ul class="toc-list">
+      <li><a class="toc-link" href="#cluster-display">Display Technologies</a></li>
+      <li><a class="toc-link" href="#cluster-agvu">AGVU-TFT Smart Clusters</a></li>
+      <li><a class="toc-link" href="#cluster-addons">Cluster Add-ons</a></li>
+      <li><a class="toc-link" href="#cluster-oem-vs-supplier">OEM vs Supplier Responsibility</a></li>
+      <li><a class="toc-link" href="#cluster-oem-deps">OEM Integration Inputs</a></li>
+    </ul>
+  </details>
 
-    <!-- MAIN -->
-    <main>
-      <!-- HERO -->
+  <!-- 5. QUALITY & LIFECYCLE -->
+  <details class="toc-section">
+    <summary class="toc-section-label">Quality & Lifecycle</summary>
+    <ul class="toc-list">
+      <li><a class="toc-link" href="#cluster-testing">Testing & Validation</a></li>
+      <li><a class="toc-link" href="#cluster-compliance">Compliance & AIS-140</a></li>
+      <li><a class="toc-link" href="#cluster-manufacturing">Manufacturing & PDI</a></li>
+      <li><a class="toc-link" href="#cluster-failure-fmea">Failure Modes & FMEA</a></li>
+      <li><a class="toc-link" href="#cluster-lifecycle">Lifecycle Philosophy & Manifesto</a></li>
+    </ul>
+  </details>
 
-      <section class="hero" id="hero">
-        <div class="hero-main">
-          <div class="hero-kicker">EV & ICE · Safety‑critical UX</div>
-          <h1 class="hero-title">
-            Design clusters as <span style="color:#166534;">decision‑support systems</span>, not just screens.
-          </h1>
-          <p class="hero-subtitle">
-            This interactive handbook packages ConnectM’s instrument cluster philosophy, AGVU smart clusters and telematics, plus OEM inputs and responsibilities, into one deployable page for RFQs and engineering teams.
-          </p>
+  <!-- 6. APPENDIX -->
+  <details class="toc-section">
+    <summary class="toc-section-label">Appendix</summary>
+    <ul class="toc-list">
+      <li><a class="toc-link" href="#appendix-A">A – Cluster FMEA</a></li>
+      <li><a class="toc-link" href="#appendix-B">B – CAN Timeout & Fallback</a></li>
+      <li><a class="toc-link" href="#appendix-C">C – OEM Integration Checklist</a></li>
+      <li><a class="toc-link" href="#D">D – Signal Dictionary & DBC-to-UI Mapping</a></li>
+      <li><a class="toc-link" href="#E">E – Boot-Time Budget & Startup Timeline</a></li>
+      <li><a class="toc-link" href="#F">F – Warranty & Field Failure Feedback Loop</a></li>
+      <li><a class="toc-link" href="#G">G – AIS-140 Cluster Compliance Checklist</a></li>
+      <li><a class="toc-link" href="#H">H – DBC Ownership & Change-Control Workflow</a></li>
+      <li><a class="toc-link" href="#I">I – Security & Diagnostics for Instrument Clusters</a></li>
+    </ul>
+  </details>
 
-          <div class="hero-badges">
-            <div class="hero-badge"><span></span>Safety, legal & brand liability surface</div>
-            <div class="hero-badge"><span></span>AGVU, VCU & 4G telematics ready</div>
-            <div class="hero-badge"><span></span>OEM input checklist & FMEA hooks</div>
-          </div>
+</aside>
 
-          <div class="hero-actions">
-            <button class="hero-btn" data-scroll="#cluster-safety">▶ Walk me through failures</button>
-            <button class="hero-btn secondary" data-scroll="#cluster-display">📊 Explore display options</button>
-            <button class="hero-btn secondary" data-scroll="#cluster-oem-deps">🔗 OEM integration inputs</button>
-          </div>
 
-          <button class="hero-btn-outline" data-scroll="#cluster-testing">
-            ⏱ Testing and failure‑mode playbook
-          </button>
+<!-- ========================= -->
+<!-- MAIN CONTENT -->
+<!-- ========================= -->
 
-          <div class="hero-grid">
-            <div class="hero-card">
-              <div class="hero-card-header">
-                <div class="hero-card-title">Cluster simulation</div>
-                <div class="hero-card-chip" id="modeChip">Mode: Cruise</div>
-              </div>
-              <div class="cluster-gauge-wrap">
-                <div class="cluster-gauge">
-                  <div class="cluster-speed">
-                    <div class="cluster-speed-label">Speed</div>
-                    <div class="cluster-speed-value">
-                      <span class="value" id="speedValue">60</span>
-                      <span class="unit">km/h</span>
-                    </div>
-                    <div class="cluster-bar-wrap">
-                      <div class="cluster-bar-label">Energy</div>
-                      <div class="cluster-bar">
-                        <div class="cluster-bar-fill" id="energyBar"></div>
-                      </div>
-                    </div>
-                    <div class="cluster-warnings" id="warningsRow">
-                      <div class="warn-pill"><div class="warn-dot"></div>ABS</div>
-                      <div class="warn-pill"><div class="warn-dot"></div>Battery</div>
-                    </div>
-                  </div>
-                  <div class="cluster-meta">
-                    <div class="cluster-meta-row">
-                      <div class="cluster-meta-pill">
-                        <span class="dot"></span> CAN OK · 50 ms
-                      </div>
-                      <div class="cluster-meta-pill">
-                        <span class="dot" style="background:#22c55e;"></span> Range 105 km
-                      </div>
-                    </div>
-                    <div class="cluster-meta-row">
-                      <div class="cluster-meta-pill">
-                        <span class="dot" style="background:#eab308;"></span> Tell‑tales: 12 active
-                      </div>
-                      <div class="cluster-meta-pill">
-                        <span class="dot" style="background:#f97316;"></span> Fallback: degraded UI
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="sim">
-            <div class="sim-row">
-              <div class="sim-label">Failure scenario</div>
-              <input type="range" min="0" max="3" value="0" id="scenarioSlider"/>
-            </div>
-            <div class="sim-label">Mode: Nominal – all signals valid, soft alerts only.</div>
-            </div>
-          </div>
+<main>
 
-             <div class="hero-side-card">
-                <div class="hero-side-title">Why clusters are different from infotainment?</div>
-                <div class="hero-side-sub">
-                  Drivers subconsciously trust cluster indications for split‑second manoeuvres, so incorrect values are more dangerous than explicit “data missing” states.
-                </div>
-                <div class="pill-row">
-                  <div class="pill"><span></span>AIS‑140 tell‑tales</div>
-                  <div class="pill"><span style="background:#22c55e;"></span>CAN timeouts</div>
-                  <div class="pill"><span style="background:#0ea5e9;"></span>OTA & rollback</div>
-                </div>
-              </div>
-            </div>
-            <div class="hero-side" id="about-connectm">
-                <div class="hero-side-card">
-                <div class="hero-side-title">ConnectM at a glance</div>
-                <div class="hero-side-sub">
-                  ConnectM provides hardware, software and cloud solutions for electric mobility, including instrument clusters, vehicle control units, telematics and connected mobility SaaS.
-                </div>
-                <ul style="padding-left:16px;margin:6px 0;font-size:11px;color:var(--muted);">
-                  <li>Serves major two‑wheeler and EV OEMs with global presence.</li>
-                  <li>Manufacturing footprint in Pune, Aurangabad, Chakan and Vietnam.</li>
-                  <li>Focus on software‑defined vehicles, analytics and fleet operations.</li>
-                </ul>
-                <div class="hero-side-metrics">
-                  <div class="metric-row">
-                    <div class="metric-label">Parts in production (2021–2025)</div>
-                    <div class="metric-value">52,764 units</div>
-                  </div>
-                  <div class="metric-row">
-                    <div class="metric-label">Total units shipped in 2025</div>
-                    <div class="metric-value">18,558 units</div>
-                  </div>
-                  <div class="metric-row">
-                    <div class="metric-label">Overall warranty rate</div>
-                    <div class="metric-value">1.8%</div>
-                  </div>
-                  <div class="metric-row">
-                    <div class="metric-label">VCU+IoT YoY growth</div>
-                    <div class="metric-value">+43.5%</div>
-                  </div>
-                  <div class="sparkline">
-                    <div class="sparkline-track"></div>
-                    <div class="sparkline-line"></div>
-                  </div>
-                  <div style="margin-top:4px;font-size:10px;color:var(--muted);">
-                    Metrics from ConnectM company profile for DCU, cluster and VCU+IoT shipments, returns and growth (2021–2025).
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-main">
+      <div class="hero-kicker">EV & ICE · Safety-critical UX</div>
 
-      <!-- FOUNDATIONS -->
-      <div class="content-section-separator">
-        <span style="width:8px;height:8px;border-radius:999px;background:#f97316;box-shadow:0 0 8px rgba(248,113,113,0.7);"></span>
-        <h2 class="content-section-title">Cluster Foundations</h2>
+      <h1 class="hero-title">
+        Design clusters as
+        <span style="color:#166534;">decision-support systems</span>,
+        not just screens.
+      </h1>
+
+      <p class="hero-subtitle">
+        This interactive handbook packages ConnectM’s instrument cluster philosophy,
+        AGVU smart clusters and telematics, plus OEM inputs and responsibilities,
+        into one deployable page for RFQs and engineering teams.
+      </p>
+
+      <div class="hero-badges">
+        <div class="hero-badge"><span></span>Safety, legal & brand liability surface</div>
+        <div class="hero-badge"><span></span>AGVU, VCU & 4G telematics ready</div>
+        <div class="hero-badge"><span></span>OEM input checklist & FMEA hooks</div>
       </div>
-<section id="cluster_what" class="section-card">
-<div class="section-header">
-  
-  <div class="section-title">What an Instrument Cluster Really Is</div>
-  <div class="section-tag">OEM + Supplier</div>
-</div>
-<div class="section-body">
-<p>
-An instrument cluster is the primary decision-support interface for the driver.
-It communicates speed, warnings, indicators, system health, and for EVs, energy and drivetrain state.
-</p>
-<p>
-From a product perspective, the cluster is not a screen.
-It is a <strong>safety, legal, and brand liability surface</strong>.
-Every value shown implicitly claims correctness.
-</p>
-<div class="flow">
-ECUs (claims) → Cluster (validation & rules) → Driver decisions
-</div>
-<p>
-Unlike infotainment systems, clusters are regulated and must behave predictably
-even when signals are delayed, missing, or incorrect.
-</p>
-<div class="note">
-Product takeaway: The cluster is where technical failure becomes legal and business risk.
-</div>
-<details>
-<summary>Common product mistake</summary>
-<p>
-Treating the cluster as a UI problem instead of a trust problem leads to unsafe vehicles.
-</p>
-</details>
-</div>
+
+      <div class="hero-actions">
+        <button class="hero-btn" data-scroll="#cluster-safety">
+          ▶ Walk me through failures
+        </button>
+        <button class="hero-btn secondary" data-scroll="#cluster-display">
+          📊 Explore display options
+        </button>
+        <button class="hero-btn secondary" data-scroll="#cluster-oem-deps">
+          🔗 OEM integration inputs
+        </button>
+      </div>
+
+      <button class="hero-btn-outline" data-scroll="#cluster-testing">
+        ⏱ Testing and failure-mode playbook
+      </button>
+    </div>
+
+<section class="section-card" id="about-connectm">
+  <div class="section-header">
+    <div class="section-title">ConnectM at a glance</div>
+  </div>
+
+  <div class="section-body">
+    <p>
+      ConnectM provides hardware, software and cloud solutions for electric
+      mobility, including instrument clusters, vehicle control units,
+      telematics and connected mobility SaaS.
+    </p>
+
+    <ul class="hero-side-list">
+      <li>Serves major two-wheeler and EV OEMs with global presence.</li>
+      <li>Manufacturing footprint in Pune, Aurangabad, Chakan and Vietnam.</li>
+      <li>Focus on software-defined vehicles, analytics and fleet operations.</li>
+    </ul>
+
+    <div class="hero-side-metrics">
+      <div class="metric-row">
+        <div class="metric-label">Parts in production (2021–2025)</div>
+        <div class="metric-value">52,764 units</div>
+      </div>
+      <div class="metric-row">
+        <div class="metric-label">Total units shipped in 2025</div>
+        <div class="metric-value">18,558 units</div>
+      </div>
+      <div class="metric-row">
+        <div class="metric-label">Overall warranty rate</div>
+        <div class="metric-value">1.8%</div>
+      </div>
+      <div class="metric-row">
+        <div class="metric-label">VCU+IoT YoY growth</div>
+        <div class="metric-value">+43.5%</div>
+      </div>
+
+      <div class="sparkline">
+        <div class="sparkline-track"></div>
+        <div class="sparkline-line"></div>
+      </div>
+
+      <div class="metric-footnote">
+        Metrics from ConnectM company profile for DCU, cluster and VCU+IoT
+        shipments, returns and growth (2021–2025).
+      </div>
+    </div>
+  </div>
 </section>
 
+  </section>
+
+  <!-- FOUNDATIONS HEADER -->
+  <div class="content-section-separator">
+    <span class="section-dot"></span>
+    <h2 class="content-section-title">Cluster Foundations</h2>
+  </div>
+
+  <!-- WHAT IS A CLUSTER -->
+  <section id="cluster_what" class="section-card">
+    <div class="section-header">
+      <div class="section-title">What an Instrument Cluster Really Is</div>
+      <div class="section-tag">OEM + Supplier</div>
+    </div>
+
+    <div class="section-body">
+      <p>
+        An instrument cluster is the primary decision-support interface for the
+        driver. It communicates speed, warnings, indicators, system health,
+        and for EVs, energy and drivetrain state.
+      </p>
+
+      <p>
+        From a product perspective, the cluster is not a screen.
+        It is a <strong>safety, legal, and brand liability surface</strong>.
+        Every value shown implicitly claims correctness.
+      </p>
+
+      <div class="flow">
+        ECUs (claims) → Cluster (validation & rules) → Driver decisions
+      </div>
+
+      <p>
+        Unlike infotainment systems, clusters are regulated and must behave
+        predictably even when signals are delayed, missing, or incorrect.
+      </p>
+
+      <div class="note">
+        Product takeaway: The cluster is where technical failure becomes legal
+        and business risk.
+      </div>
+
+      <details>
+        <summary>Common product mistake</summary>
+        <p>
+          Treating the cluster as a UI problem instead of a trust problem leads
+          to unsafe vehicles.
+        </p>
+      </details>
+    </div>
+  </section>
+
+<!-- INFOTAINMENT VS CLUSTER -->
+<section class="section-card" id="infotainment-vs-cluster">
+  <div class="section-header">
+    <div class="section-title">
+      Why clusters are different from infotainment
+    </div>
+  </div>
+
+  <div class="section-body">
+    <p>
+      Drivers subconsciously trust cluster indications for split-second
+      manoeuvres, so incorrect values are more dangerous than explicit
+      “data missing” states.
+    </p>
+
+    <div class="pill-row">
+      <div class="pill"><span></span>AIS-140 tell-tales</div>
+      <div class="pill"><span style="background:#22c55e;"></span>CAN timeouts</div>
+      <div class="pill"><span style="background:#0ea5e9;"></span>OTA & rollback</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- CLUSTER SAFETY -->
+
       <section class="section-card" id="cluster-safety">
-        <div class="section-header">
-          <div class="section-title">Why clusters are safety‑critical</div>
-          <div class="section-tag">Risk & regulation</div>
+  <div class="section-header">
+    <div class="section-title">Why clusters are safety-critical</div>
+    <div class="section-tag">Risk & regulation</div>
+  </div>
+
+  <div class="section-body">
+    <p>
+      Drivers subconsciously trust cluster indications for split-second decisions,
+      so misleading values are more dangerous than honest “data missing” states and
+      are tightly regulated.
+    </p>
+
+    <p>
+      Regulations therefore specify not just what must be shown but how the cluster
+      behaves when data is missing, delayed, or implausible.
+    </p>
+
+    <div class="sim">
+      <div class="sim-pill" id="scenarioLabel">
+        <div class="sim-indicator" id="scenarioIndicator"></div>
+        Mode: Nominal – all signals valid, soft alerts only.
+      </div>
+
+      <div style="margin-top:4px;font-size:10px;color:var(--muted);">
+        Slide to see how the cluster should freeze values, fall back to safe defaults,
+        or reboot with mandatory tell-tales during CAN loss, sensor faults, and power
+        glitches.
+      </div>
+    </div>
+
+    <div class="hero-grid">
+      <div class="hero-card">
+        <div class="hero-card-header">
+          <div class="hero-card-title">Cluster simulation</div>
+          <div class="hero-card-chip" id="modeChip">Mode: Cruise</div>
         </div>
-        <div class="section-body">
-          <p>
-            Drivers subconsciously trust cluster indications for split‑second decisions, so misleading values are more dangerous than honest “data missing” states and are tightly regulated.
-          </p>
-          <p>
-            Regulations therefore specify not just what must be shown but how the cluster behaves when data is missing, delayed or implausible.
-          </p>
-          <div class="sim">
-            <div class="sim-pill" id="scenarioLabel">
-              <div class="sim-indicator" id="scenarioIndicator"></div>
-              Mode: Nominal – all signals valid, soft alerts only.
+
+        <div class="cluster-gauge-wrap">
+          <div class="cluster-gauge">
+            <div class="cluster-speed">
+              <div class="cluster-speed-label">Speed</div>
+
+              <div class="cluster-speed-value">
+                <span class="value" id="speedValue">60</span>
+                <span class="unit">km/h</span>
+              </div>
+
+              <div class="cluster-bar-wrap">
+                <div class="cluster-bar-label">Energy</div>
+                <div class="cluster-bar">
+                  <div class="cluster-bar-fill" id="energyBar"></div>
+                </div>
+              </div>
+
+              <div class="cluster-warnings" id="warningsRow">
+                <div class="warn-pill">
+                  <div class="warn-dot"></div>
+                  ABS
+                </div>
+                <div class="warn-pill">
+                  <div class="warn-dot"></div>
+                  Battery
+                </div>
+              </div>
             </div>
-            <div style="margin-top:4px;font-size:10px;color:var(--muted);">
-              Slide to see how the cluster should freeze values, fall back to safe defaults or reboot with mandatory tell‑tales during CAN loss, sensor faults and power glitches.
+
+            <div class="cluster-meta">
+              <div class="cluster-meta-row">
+                <div class="cluster-meta-pill">
+                  <span class="dot"></span>
+                  CAN OK · 50 ms
+                </div>
+                <div class="cluster-meta-pill">
+                  <span class="dot" style="background:#22c55e;"></span>
+                  Range 105 km
+                </div>
+              </div>
+
+              <div class="cluster-meta-row">
+                <div class="cluster-meta-pill">
+                  <span class="dot" style="background:#eab308;"></span>
+                  Tell-tales: 12 active
+                </div>
+                <div class="cluster-meta-pill">
+                  <span class="dot" style="background:#f97316;"></span>
+                  Fallback: degraded UI
+                </div>
+              </div>
             </div>
           </div>
-          <div class="accordion-item open">
-            <div class="accordion-header">
-              <div class="accordion-title">
-                <div class="accordion-badge">Tap to expand</div>
-                Regulatory intent in practice
-              </div>
-              <div class="accordion-icon">›</div>
-            </div>
-            <div class="accordion-body">
-              <div class="accordion-inner">
-                <ul>
-                  <li>Most clauses exist because past cluster failures hurt drivers, so each rule encodes a safety lesson.</li>
-                  <li>Specification must cover degraded behaviour for late, missing or implausible inputs, not just nominal data.</li>
-                  <li>Mandatory tell‑tales must remain visible and dominant even during transitions or reboots.</li>
-                </ul>
-              </div>
-            </div>
+        </div>
+
+        <div class="sim">
+          <div class="sim-row">
+            <div class="sim-label">Failure scenario</div>
+            <input
+              type="range"
+              min="0"
+              max="3"
+              value="0"
+              id="scenarioSlider"
+            />
+          </div>
+          <div class="sim-label">
+            Mode: Nominal – all signals valid, soft alerts only.
           </div>
         </div>
-        <br>
-        <div class="section-body">
-<p>
-Drivers subconsciously trust the cluster and react without questioning accuracy.
-Incorrect information is more dangerous than missing information.
-</p>
-<div class="flow">
-Incorrect data → High risk  
-Missing data + warning → Controlled risk
-</div>
-<div class="note">
-Product Takeaway: Silence with warning is safer than confident misinformation.
-</div>
-<details>
-<summary>Regulatory intent</summary>
-<p>
-Most regulations exist because earlier cluster failures caused accidents.
-</p>
-</details>
-</div>
-      </section>
+      </div>
+    </div>
+
+    <div class="accordion-item open">
+      <div class="accordion-header">
+        <div class="accordion-title">
+          <div class="accordion-badge">Tap to expand</div>
+          Regulatory intent in practice
+        </div>
+        <div class="accordion-icon">›</div>
+      </div>
+
+      <div class="accordion-body">
+        <div class="accordion-inner">
+          <ul>
+            <li>
+              Most clauses exist because past cluster failures hurt drivers,
+              so each rule encodes a safety lesson.
+            </li>
+            <li>
+              Specifications must cover degraded behaviour for late, missing,
+              or implausible inputs—not just nominal data.
+            </li>
+            <li>
+              Mandatory tell-tales must remain visible and dominant even during
+              transitions or reboots.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <br />
+
+  <div class="section-body">
+    <p>
+      Drivers subconsciously trust the cluster and react without questioning
+      accuracy. Incorrect information is more dangerous than missing information.
+    </p>
+
+    <div class="flow">
+      Incorrect data → High risk<br />
+      Missing data + warning → Controlled risk
+    </div>
+
+    <div class="note">
+      Product Takeaway: Silence with warning is safer than confident misinformation.
+    </div>
+
+    <details>
+      <summary>Regulatory intent</summary>
+      <p>
+        Most regulations exist because earlier cluster failures caused accidents.
+      </p>
+    </details>
+  </div>
+</section>
+
 
       <section class="section-card" id="cluster-building-blocks">
         <div class="section-header">
@@ -1566,377 +1677,6 @@ Critical warnings must override all screens, animations and themes.
         </div>
       </section>
 
-      <!-- QUALITY & LIFECYCLE -->
-      <div class="content-section-separator">
-        <h2 class="content-section-title">Quality & Lifecycle</h2>
-      </div>
-      <section class="two-column" id="cluster-testing">
-        <div class="section-card">
-          <div class="section-header">
-            <div class="section-title">Testing & validation</div>
-            <div class="section-tag">Quality lab</div>
-          </div>
-          <div class="section-body">
-            <p>
-              Testing focuses on failure paths as much as success, intentionally driving the cluster into CAN timeouts, sensor faults, EMI events, power cycles and OTA disruptions.
-            </p>
-            <p>
-              Test hooks and logs are expected so OEM labs can script repeatable fault injection campaigns.
-            </p>
-          </div>
-          <div class="flow">
-SIL → HIL → Vehicle → Field
-</div>
-        </div>
-
-        <div class="section-card" id="cluster-compliance">
-          <div class="section-header">
-            <div class="section-title">Compliance (AIS‑140 and others)</div>
-            <div class="section-tag">Standards</div>
-          </div>
-          <div class="section-body">
-            <p>
-              Compliance guidance stresses that mandatory tell‑tales, including telematics‑linked AIS‑140 alerts, cannot be hidden, dimmed or overridden by cosmetic UI.
-            </p>
-            <p>
-              AGVU clusters remain safety systems and must respect driver‑distraction limits despite navigation and media features.[file:2]
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="two-column">
-        <div class="section-card" id="cluster-manufacturing">
-          <div class="section-header">
-            <div class="section-title">Manufacturing & PDI</div>
-            <div class="section-tag">Factory</div>
-          </div>
-          <div class="section-body">
-            <p>
-              Many cluster issues originate on the line rather than in design, so robust PDI, AOI, ICT and end‑of‑line tests are essential.
-            </p>
-            <p>
-              ConnectM’s manufacturing sites use automotive‑grade processes and certifications to ensure quality and traceability.
-            </p>
-          </div>
-        </div>
-
-        <div class="section-card" id="cluster-failure-fmea">
-          <div class="section-header">
-            <div class="section-title">Failure modes & FMEA</div>
-            <div class="section-tag">Reliability</div>
-          </div>
-          <div class="section-body">
-            <p>
-              Failure‑mode and effects analysis is used to anticipate cluster failures across hardware and software, feeding into test plans and risk priorities.
-            </p>
-            <p>
-              Field warranty data from clusters, DCUs and VCU+IoT products informs FMEA rankings over time.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="two-column" id="cluster-lifecycle">
-        <div class="section-card">
-          <div class="section-header">
-            <div class="section-title">Lifecycle & OTA</div>
-            <div class="section-tag">In‑field updates</div>
-          </div>
-          <div class="section-body">
-            <p>
-              Lifecycle guidance emphasises that rollback is as important as update, with clearly defined downgrade and recovery paths for every firmware.
-            </p>
-            <p>
-              OTA boundaries between cluster, VCU and cloud must be explicit to avoid inconsistent states and diagnostic blind spots.
-            </p>
-          </div>
-        </div>
-
-        <div class="section-card">
-          <div class="section-header">
-            <div class="section-title">Product fresher manifesto</div>
-            <div class="section-tag">Team culture</div>
-          </div>
-          <div class="section-body">
-            <p>
-              The manifesto encodes rules such as “never guess data”, “safety first” and “trust over cosmetics” to guide new engineers working on clusters.
-            </p>
-            <p>
-              It reinforces the idea that honest gaps plus warnings are better than plausibly smooth but incorrect readings.
-            </p>
-          </div>
-          <div class="section-body">
-<ul>
-<li>Never guess missing data</li>
-<li>Define failure before features</li>
-<li>Compliance beats roadmap</li>
-<li>Safety beats aesthetics</li>
-</ul>
-</div>
-        </div>
-      </section>
-
-      <!-- TECHNOLOGY -->
-      <div class="content-section-separator">
-        <h2 class="content-section-title">Technology & OEM</h2>
-      </div>
-      <section class="section-card" id="cluster-display">
-        <div class="section-header">
-          <div class="section-title">Display technologies used in clusters</div>
-          <div class="section-tag">Technology matrix</div>
-        </div>
-        <div class="section-body">
-          <p>
-            Display selection affects cost, power, UI flexibility and upgrade paths, with options including monochrome segment, VA/PMVA segment, TFT and AGVU‑TFT.[file:2]
-          </p>
-          <p>
-            Under‑specifying display capability early can block future features or force hardware redesigns.
-          </p>
-
-          <div class="tabs">
-            <button class="tab active" data-tab="seg">Segmented</button>
-            <button class="tab" data-tab="tft">TFT</button>
-            <button class="tab" data-tab="agvu">AGVU</button>
-          </div>
-
-          <div class="tab-panel active" id="tab-seg">
-            <strong>Segmented displays</strong> suit cost‑sensitive vehicles where reliability and sunlight performance outweigh rich animations.[file:2]
-            <div class="matrix-grid">
-              <div class="matrix-card">
-                <div class="matrix-label">Monochrome segment</div>
-                <div class="matrix-value">Fixed segments, very high reliability, minimal UI.</div>
-                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(0.4);"></div></div>
-              </div>
-              <div class="matrix-card">
-                <div class="matrix-label">VA / PMVA segment</div>
-                <div class="matrix-value">Better contrast and viewing angle; supports limited colour icons.</div>
-                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(0.55);"></div></div>
-              </div>
-              <div class="matrix-card">
-                <div class="matrix-label">Colour‑segmented</div>
-                <div class="matrix-value">Single screens with LED‑based colour segments and hardware customisation.</div>
-                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(0.6);"></div></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="tab-panel" id="tab-tft">
-            <strong>TFT clusters</strong> provide full‑colour UIs with animated logos, multiple modes and navigation‑friendly layouts.[file:2]
-            <div class="matrix-grid">
-              <div class="matrix-card">
-                <div class="matrix-label">UX flexibility</div>
-                <div class="matrix-value">Brand themes, multiple screens and rich gauge layouts.</div>
-                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(0.9);"></div></div>
-              </div>
-              <div class="matrix-card">
-                <div class="matrix-label">Brightness</div>
-                <div class="matrix-value">High brightness (~900 nits) with photosensor‑based auto‑dimming.</div>
-                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(0.85);"></div></div>
-              </div>
-              <div class="matrix-card">
-                <div class="matrix-label">Power draw</div>
-                <div class="matrix-value">Higher than segments but manageable via backlight control.</div>
-                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(0.7);background:linear-gradient(90deg,#f97316,#ef4444);"></div></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="tab-panel" id="tab-agvu">
-            <strong>AGVU‑TFT smart clusters</strong> combine RTOS‑based navigation, limited multimedia and tight integration with VCU and telematics.[file:2]
-            <div class="matrix-grid">
-              <div class="matrix-card">
-                <div class="matrix-label">Navigation</div>
-                <div class="matrix-value">Supports turn‑by‑turn guidance with cluster‑appropriate layouts.</div>
-                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(1);"></div></div>
-              </div>
-              <div class="matrix-card">
-                <div class="matrix-label">Distraction risk</div>
-                <div class="matrix-value">Must avoid cognitive overload and keep safety foremost.</div>
-                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(0.8);background:linear-gradient(90deg,#facc15,#f97316,#ef4444);"></div></div>
-              </div>
-              <div class="matrix-card">
-                <div class="matrix-label">Integration</div>
-                <div class="matrix-value">Can host cluster, VCU and 4G telematics in one unit.</div>
-                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(0.95);"></div></div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <br>
-        <table>
-  <thead>
-    <tr>
-      <th>Type</th>
-      <th>Characteristics</th>
-      <th>When Used</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Monochrome Segment</td>
-      <td>Fixed, low power</td>
-      <td>Entry-level</td>
-    </tr>
-    <tr>
-      <td>VA / PMVA</td>
-      <td>Better contrast</td>
-      <td>Mid-range</td>
-    </tr>
-    <tr>
-      <td>TFT</td>
-      <td>Full graphics</td>
-      <td>EVs, buses</td>
-    </tr>
-    <tr>
-      <td>AGVU-TFT</td>
-      <td>Maps & media</td>
-      <td>Smart clusters</td>
-    </tr>
-  </tbody>
-</table>
-
-      </section>
-
-      <section class="section-card" id="cluster-agvu">
-        <div class="section-header">
-          <div class="section-title">AGVU‑TFT multimedia & maps</div>
-          <div class="section-tag">Smart clusters</div>
-        </div>
-        <div class="section-body">
-          <p>
-            AGVU‑TFT clusters extend traditional clusters with navigation, screen mirroring, Bluetooth connectivity and touch or non‑touch interfaces, while remaining safety‑critical.[file:2]
-          </p>
-          <p>
-            Typical use‑cases include 2W/3W EVs, golf carts, agricultural and construction vehicles with integrated cluster, VCU and telematics.
-          </p>
-        </div>
-        <div class="flow">
-  Vehicle data + Maps + Media → AGVU-TFT → Driver (context-aware view)
-</div>
-
-<div class="note">
-  <strong>Product takeaway:</strong> Safety overlays must always override maps and media content.
-</div>
-
-<details>
-  <summary>Tap to expand: Driver distraction risk</summary>
-  <p>
-    AGVU features must be designed to minimize cognitive overload and comply with
-    applicable driver-distraction and functional-safety norms.
-  </p>
-</details>
-
-      </section>
-
-      <section class="section-card" id="cluster-addons">
-        <div class="section-header">
-          <div class="section-title">Cluster add‑ons & system impact</div>
-          <div class="section-tag">Integration</div>
-        </div>
-        <div class="section-body">
-          <p>
-            Add‑ons such as buzzers, telematics, Bluetooth, IMUs and internal batteries enhance capability but increase power, EMI, software and certification complexity.[file:2]
-          </p>
-          <p>
-            Most integration problems arise from underestimating these impacts, so add‑ons must be budgeted and tested from the start.
-          </p>
-        </div>
-        <div class="section-body">
-<table>
-<tr><th>Add-on</th><th>Impact</th></tr>
-<tr><td>Buzzer</td><td>EMI, tone tuning</td></tr>
-<tr><td>Telematics</td><td>Power, security</td></tr>
-<tr><td>Bluetooth</td><td>UX complexity</td></tr>
-<tr><td>IMU</td><td>Calibration</td></tr>
-<tr><td>Internal Battery</td><td>Aging, thermal</td></tr>
-</table>
-</div>
-      </section>
-
-
-      <!-- SECTION: OEM vs Supplier responsibilities -->
-        <section class="section-card" id="cluster-oem-vs-supplier">  
-          <div class="section-header">
-            <div class="section-title">
-              <span style="width:8px;height:8px;border-radius:999px;background:#4ade80;box-shadow:0 0 7px rgba(74,222,128,0.9);"></span>
-              OEM vs Supplier responsibility map
-            </div>
-            <div class="section-tag">Ownership</div>
-          </div>
-          <div class="section-body">
-            <p>
-              Clear ownership boundaries between OEM and supplier across signals, UI, testing and OTA reduce defects and RFQ ambiguity. [file:3]
-            </p>
-            <p>
-              Use the matrix below during RFQ and SoW discussions to freeze who owns CAN semantics, signal‑to‑screen mapping, priority logic and lifecycle policies. [file:3]
-            </p>
-
-            <div class="table-wrap" aria-label="OEM vs Supplier responsibilities">
-              <table>
-                <thead>
-                <tr>
-                  <th>Topic</th>
-                  <th>OEM responsibility</th>
-                  <th>Supplier responsibility</th>
-                </tr>
-                </thead>
-                <tbody>
-                <tr>
-                  <td>1. Instrument cluster definition</td>
-                  <td>Define use‑cases, vehicle segments, brand positioning and target UX. [file:1][file:3]</td>
-                  <td>Translate into hardware, software and UI architecture proposals. [file:3]</td>
-                </tr>
-                <tr>
-                  <td>2. Safety‑critical behaviour</td>
-                  <td>Specify safety goals and acceptable degraded behaviours. [file:1][file:3]</td>
-                  <td>Implement priority and override logic so safety alerts dominate UI. [file:3]</td>
-                </tr>
-                <tr>
-                  <td>3. CAN signals & interpretation</td>
-                  <td>Provide DBC, ownership, versions and timeouts for all signals. [file:1][file:3]</td>
-                  <td>Validate, time‑bound and sanity‑check CAN inputs before display. [file:1][file:3]</td>
-                </tr>
-                <tr>
-                  <td>4. Signal → screen mapping</td>
-                  <td>Approve which parameters are exposed to the driver. [file:3]</td>
-                  <td>Implement every widget as a documented promise to the driver. [file:3]</td>
-                </tr>
-                <tr>
-                  <td>5. UI & HMI principles</td>
-                  <td>Define clarity, language, iconography and legal constraints. [file:3]</td>
-                  <td>Design layouts where clarity consistently beats aesthetics. [file:3]</td>
-                </tr>
-                <tr>
-                  <td>6. Hardware & EMI/EMC</td>
-                  <td>Provide vehicle‑level power profiles and constraints. [file:1][file:3]</td>
-                  <td>Engineer for power and EMI robustness; own certification results. [file:1][file:2][file:3]</td>
-                </tr>
-                <tr>
-                  <td>7. Software & OTA</td>
-                  <td>Define ownership of firmware, OTA servers and rollback policy. [file:3]</td>
-                  <td>Implement software basics, update mechanisms and fallbacks. [file:3]</td>
-                </tr>
-                <tr>
-                  <td>8. Testing & validation</td>
-                  <td>Specify test coverage including vehicle‑level validation. [file:3]</td>
-                  <td>Execute tests with emphasis on failure paths, not just success. [file:3]</td>
-                </tr>
-                <tr>
-                  <td>9. Manufacturing & PDI</td>
-                  <td>Integrate PDI into plant processes to catch line‑origin defects. [file:3]</td>
-                  <td>Provide test jigs, diagnostics and golden references. [file:3]</td>
-                </tr>
-                <tr>
-                  <td>10. Lifecycle & product fresher manifesto</td>
-                  <td>Set expectations for data quality and safety‑first behaviour. [file:1][file:3]</td>
-                  <td>Never guess data, always fail loud and safe. [file:1][file:3]</td>
-                </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </section>
         <!-- SECTION: Integration dependencies & RFQ -->
         <section class="section-card" id="cluster-oem-deps">
           <div class="section-header">
@@ -2481,6 +2221,10 @@ SIL → HIL → Vehicle → Field
             
         </div>
     </section>
+      <div class="content-section-separator">
+    <span class="section-dot"></span>
+    <h2 class="content-section-title">Simulators</h2>
+  </div>
 <section id="sim">
     <h1>Integrated Simulation Lab</h1>
 
@@ -2578,6 +2322,404 @@ SIL → HIL → Vehicle → Field
     <div id="log-panel" class="log-panel"></div>
   </div>
 </section>
+
+
+      <!-- TECHNOLOGY -->
+
+      <div class="content-section-separator">
+        <h2 class="content-section-title">Technology & OEM</h2>
+      </div>
+      <section class="section-card" id="cluster-display">
+        <div class="section-header">
+          <div class="section-title">Display technologies used in clusters</div>
+          <div class="section-tag">Technology matrix</div>
+        </div>
+        <div class="section-body">
+          <p>
+            Display selection affects cost, power, UI flexibility and upgrade paths, with options including monochrome segment, VA/PMVA segment, TFT and AGVU‑TFT.[file:2]
+          </p>
+          <p>
+            Under‑specifying display capability early can block future features or force hardware redesigns.
+          </p>
+
+          <div class="tabs">
+            <button class="tab active" data-tab="seg">Segmented</button>
+            <button class="tab" data-tab="tft">TFT</button>
+            <button class="tab" data-tab="agvu">AGVU</button>
+          </div>
+
+          <div class="tab-panel active" id="tab-seg">
+            <strong>Segmented displays</strong> suit cost‑sensitive vehicles where reliability and sunlight performance outweigh rich animations.[file:2]
+            <div class="matrix-grid">
+              <div class="matrix-card">
+                <div class="matrix-label">Monochrome segment</div>
+                <div class="matrix-value">Fixed segments, very high reliability, minimal UI.</div>
+                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(0.4);"></div></div>
+              </div>
+              <div class="matrix-card">
+                <div class="matrix-label">VA / PMVA segment</div>
+                <div class="matrix-value">Better contrast and viewing angle; supports limited colour icons.</div>
+                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(0.55);"></div></div>
+              </div>
+              <div class="matrix-card">
+                <div class="matrix-label">Colour‑segmented</div>
+                <div class="matrix-value">Single screens with LED‑based colour segments and hardware customisation.</div>
+                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(0.6);"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-tft">
+            <strong>TFT clusters</strong> provide full‑colour UIs with animated logos, multiple modes and navigation‑friendly layouts.[file:2]
+            <div class="matrix-grid">
+              <div class="matrix-card">
+                <div class="matrix-label">UX flexibility</div>
+                <div class="matrix-value">Brand themes, multiple screens and rich gauge layouts.</div>
+                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(0.9);"></div></div>
+              </div>
+              <div class="matrix-card">
+                <div class="matrix-label">Brightness</div>
+                <div class="matrix-value">High brightness (~900 nits) with photosensor‑based auto‑dimming.</div>
+                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(0.85);"></div></div>
+              </div>
+              <div class="matrix-card">
+                <div class="matrix-label">Power draw</div>
+                <div class="matrix-value">Higher than segments but manageable via backlight control.</div>
+                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(0.7);background:linear-gradient(90deg,#f97316,#ef4444);"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-agvu">
+            <strong>AGVU‑TFT smart clusters</strong> combine RTOS‑based navigation, limited multimedia and tight integration with VCU and telematics.[file:2]
+            <div class="matrix-grid">
+              <div class="matrix-card">
+                <div class="matrix-label">Navigation</div>
+                <div class="matrix-value">Supports turn‑by‑turn guidance with cluster‑appropriate layouts.</div>
+                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(1);"></div></div>
+              </div>
+              <div class="matrix-card">
+                <div class="matrix-label">Distraction risk</div>
+                <div class="matrix-value">Must avoid cognitive overload and keep safety foremost.</div>
+                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(0.8);background:linear-gradient(90deg,#facc15,#f97316,#ef4444);"></div></div>
+              </div>
+              <div class="matrix-card">
+                <div class="matrix-label">Integration</div>
+                <div class="matrix-value">Can host cluster, VCU and 4G telematics in one unit.</div>
+                <div class="matrix-bar"><div class="matrix-bar-fill" style="transform:scaleX(0.95);"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <br>
+        <table>
+  <thead>
+    <tr>
+      <th>Type</th>
+      <th>Characteristics</th>
+      <th>When Used</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Monochrome Segment</td>
+      <td>Fixed, low power</td>
+      <td>Entry-level</td>
+    </tr>
+    <tr>
+      <td>VA / PMVA</td>
+      <td>Better contrast</td>
+      <td>Mid-range</td>
+    </tr>
+    <tr>
+      <td>TFT</td>
+      <td>Full graphics</td>
+      <td>EVs, buses</td>
+    </tr>
+    <tr>
+      <td>AGVU-TFT</td>
+      <td>Maps & media</td>
+      <td>Smart clusters</td>
+    </tr>
+  </tbody>
+</table>
+
+      </section>
+
+      <section class="section-card" id="cluster-agvu">
+        <div class="section-header">
+          <div class="section-title">AGVU‑TFT multimedia & maps</div>
+          <div class="section-tag">Smart clusters</div>
+        </div>
+        <div class="section-body">
+          <p>
+            AGVU‑TFT clusters extend traditional clusters with navigation, screen mirroring, Bluetooth connectivity and touch or non‑touch interfaces, while remaining safety‑critical.[file:2]
+          </p>
+          <p>
+            Typical use‑cases include 2W/3W EVs, golf carts, agricultural and construction vehicles with integrated cluster, VCU and telematics.
+          </p>
+        </div>
+        <div class="flow">
+  Vehicle data + Maps + Media → AGVU-TFT → Driver (context-aware view)
+</div>
+
+<div class="note">
+  <strong>Product takeaway:</strong> Safety overlays must always override maps and media content.
+</div>
+
+<details>
+  <summary>Tap to expand: Driver distraction risk</summary>
+  <p>
+    AGVU features must be designed to minimize cognitive overload and comply with
+    applicable driver-distraction and functional-safety norms.
+  </p>
+</details>
+
+      </section>
+
+      <section class="section-card" id="cluster-addons">
+        <div class="section-header">
+          <div class="section-title">Cluster add‑ons & system impact</div>
+          <div class="section-tag">Integration</div>
+        </div>
+        <div class="section-body">
+          <p>
+            Add‑ons such as buzzers, telematics, Bluetooth, IMUs and internal batteries enhance capability but increase power, EMI, software and certification complexity.[file:2]
+          </p>
+          <p>
+            Most integration problems arise from underestimating these impacts, so add‑ons must be budgeted and tested from the start.
+          </p>
+        </div>
+        <div class="section-body">
+<table>
+<tr><th>Add-on</th><th>Impact</th></tr>
+<tr><td>Buzzer</td><td>EMI, tone tuning</td></tr>
+<tr><td>Telematics</td><td>Power, security</td></tr>
+<tr><td>Bluetooth</td><td>UX complexity</td></tr>
+<tr><td>IMU</td><td>Calibration</td></tr>
+<tr><td>Internal Battery</td><td>Aging, thermal</td></tr>
+</table>
+</div>
+      </section>
+
+
+      <!-- SECTION: OEM vs Supplier responsibilities -->
+        <section class="section-card" id="cluster-oem-vs-supplier">  
+          <div class="section-header">
+            <div class="section-title">
+              <span style="width:8px;height:8px;border-radius:999px;background:#4ade80;box-shadow:0 0 7px rgba(74,222,128,0.9);"></span>
+              OEM vs Supplier responsibility map
+            </div>
+            <div class="section-tag">Ownership</div>
+          </div>
+          <div class="section-body">
+            <p>
+              Clear ownership boundaries between OEM and supplier across signals, UI, testing and OTA reduce defects and RFQ ambiguity. [file:3]
+            </p>
+            <p>
+              Use the matrix below during RFQ and SoW discussions to freeze who owns CAN semantics, signal‑to‑screen mapping, priority logic and lifecycle policies. [file:3]
+            </p>
+
+            <div class="table-wrap" aria-label="OEM vs Supplier responsibilities">
+              <table>
+                <thead>
+                <tr>
+                  <th>Topic</th>
+                  <th>OEM responsibility</th>
+                  <th>Supplier responsibility</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                  <td>1. Instrument cluster definition</td>
+                  <td>Define use‑cases, vehicle segments, brand positioning and target UX. [file:1][file:3]</td>
+                  <td>Translate into hardware, software and UI architecture proposals. [file:3]</td>
+                </tr>
+                <tr>
+                  <td>2. Safety‑critical behaviour</td>
+                  <td>Specify safety goals and acceptable degraded behaviours. [file:1][file:3]</td>
+                  <td>Implement priority and override logic so safety alerts dominate UI. [file:3]</td>
+                </tr>
+                <tr>
+                  <td>3. CAN signals & interpretation</td>
+                  <td>Provide DBC, ownership, versions and timeouts for all signals. [file:1][file:3]</td>
+                  <td>Validate, time‑bound and sanity‑check CAN inputs before display. [file:1][file:3]</td>
+                </tr>
+                <tr>
+                  <td>4. Signal → screen mapping</td>
+                  <td>Approve which parameters are exposed to the driver. [file:3]</td>
+                  <td>Implement every widget as a documented promise to the driver. [file:3]</td>
+                </tr>
+                <tr>
+                  <td>5. UI & HMI principles</td>
+                  <td>Define clarity, language, iconography and legal constraints. [file:3]</td>
+                  <td>Design layouts where clarity consistently beats aesthetics. [file:3]</td>
+                </tr>
+                <tr>
+                  <td>6. Hardware & EMI/EMC</td>
+                  <td>Provide vehicle‑level power profiles and constraints. [file:1][file:3]</td>
+                  <td>Engineer for power and EMI robustness; own certification results. [file:1][file:2][file:3]</td>
+                </tr>
+                <tr>
+                  <td>7. Software & OTA</td>
+                  <td>Define ownership of firmware, OTA servers and rollback policy. [file:3]</td>
+                  <td>Implement software basics, update mechanisms and fallbacks. [file:3]</td>
+                </tr>
+                <tr>
+                  <td>8. Testing & validation</td>
+                  <td>Specify test coverage including vehicle‑level validation. [file:3]</td>
+                  <td>Execute tests with emphasis on failure paths, not just success. [file:3]</td>
+                </tr>
+                <tr>
+                  <td>9. Manufacturing & PDI</td>
+                  <td>Integrate PDI into plant processes to catch line‑origin defects. [file:3]</td>
+                  <td>Provide test jigs, diagnostics and golden references. [file:3]</td>
+                </tr>
+                <tr>
+                  <td>10. Lifecycle & product fresher manifesto</td>
+                  <td>Set expectations for data quality and safety‑first behaviour. [file:1][file:3]</td>
+                  <td>Never guess data, always fail loud and safe. [file:1][file:3]</td>
+                </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+<!-- QUALITY & LIFECYCLE -->
+<div class="content-section-separator">
+  <h2 class="content-section-title">Quality & Lifecycle</h2>
+</div>
+
+<section class="two-column" id="cluster-testing">
+  <div class="section-card">
+    <div class="section-header">
+      <div class="section-title">Testing & validation</div>
+      <div class="section-tag">Quality lab</div>
+    </div>
+
+    <div class="section-body">
+      <p>
+        Testing focuses on failure paths as much as success, intentionally driving
+        the cluster into CAN timeouts, sensor faults, EMI events, power cycles and
+        OTA disruptions.
+      </p>
+      <p>
+        Test hooks and logs are expected so OEM labs can script repeatable fault
+        injection campaigns.
+      </p>
+    </div>
+
+    <div class="flow">
+      SIL → HIL → Vehicle → Field
+    </div>
+  </div>
+
+  <div class="section-card" id="cluster-compliance">
+    <div class="section-header">
+      <div class="section-title">Compliance (AIS-140 and others)</div>
+      <div class="section-tag">Standards</div>
+    </div>
+
+    <div class="section-body">
+      <p>
+        Compliance guidance stresses that mandatory tell-tales, including
+        telematics-linked AIS-140 alerts, cannot be hidden, dimmed or overridden
+        by cosmetic UI.
+      </p>
+      <p>
+        AGVU clusters remain safety systems and must respect driver-distraction
+        limits despite navigation and media features.[file:2]
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="two-column">
+  <div class="section-card" id="cluster-manufacturing">
+    <div class="section-header">
+      <div class="section-title">Manufacturing & PDI</div>
+      <div class="section-tag">Factory</div>
+    </div>
+
+    <div class="section-body">
+      <p>
+        Many cluster issues originate on the line rather than in design, so robust
+        PDI, AOI, ICT and end-of-line tests are essential.
+      </p>
+      <p>
+        ConnectM’s manufacturing sites use automotive-grade processes and
+        certifications to ensure quality and traceability.
+      </p>
+    </div>
+  </div>
+
+  <div class="section-card" id="cluster-failure-fmea">
+    <div class="section-header">
+      <div class="section-title">Failure modes & FMEA</div>
+      <div class="section-tag">Reliability</div>
+    </div>
+
+    <div class="section-body">
+      <p>
+        Failure-mode and effects analysis is used to anticipate cluster failures
+        across hardware and software, feeding into test plans and risk priorities.
+      </p>
+      <p>
+        Field warranty data from clusters, DCUs and VCU+IoT products informs FMEA
+        rankings over time.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="two-column" id="cluster-lifecycle">
+  <div class="section-card">
+    <div class="section-header">
+      <div class="section-title">Lifecycle & OTA</div>
+      <div class="section-tag">In-field updates</div>
+    </div>
+
+    <div class="section-body">
+      <p>
+        Lifecycle guidance emphasises that rollback is as important as update,
+        with clearly defined downgrade and recovery paths for every firmware.
+      </p>
+      <p>
+        OTA boundaries between cluster, VCU and cloud must be explicit to avoid
+        inconsistent states and diagnostic blind spots.
+      </p>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-header">
+      <div class="section-title">Product fresher manifesto</div>
+      <div class="section-tag">Team culture</div>
+    </div>
+
+    <div class="section-body">
+      <p>
+        The manifesto encodes rules such as “never guess data”, “safety first” and
+        “trust over cosmetics” to guide new engineers working on clusters.
+      </p>
+      <p>
+        It reinforces the idea that honest gaps plus warnings are better than
+        plausibly smooth but incorrect readings.
+      </p>
+    </div>
+
+    <div class="section-body">
+      <ul>
+        <li>Never guess missing data</li>
+        <li>Define failure before features</li>
+        <li>Compliance beats roadmap</li>
+        <li>Safety beats aesthetics</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 
       <div class="content-section-separator">
         <h2 class="content-section-title">Appendix</h2>
