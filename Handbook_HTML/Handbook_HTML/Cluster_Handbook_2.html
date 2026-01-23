@@ -1183,38 +1183,6 @@ details > summary {
   transform: scale(1.03);
 }
 
-.sheet-modal {
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,0,0.7);
-  display: none;
-  z-index: 9999;
-}
-
-.sheet-header {
-  height: 50px;
-  background: #111;
-  color: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 16px;
-  font-weight: 600;
-}
-
-.sheet-header button {
-  background: none;
-  border: none;
-  color: #fff;
-  font-size: 20px;
-  cursor: pointer;
-}
-
-.sheet-modal iframe {
-  width: 100%;
-  height: calc(100% - 50px);
-  background: #fff;
-}
 
   </style>
 </head>
@@ -2840,24 +2808,6 @@ Critical warnings must override all screens, animations and themes.
          class="hero-btn secondary">
          ⬇ Download spreadsheet
       </a>
-
-      <a href="javascript:void(0)" onclick="openSheet()" class="hero-btn secondary outline">
-        👁 View spreadsheet
-      </a>
-    </div>
-
-    <div id="sheetModal" class="sheet-modal">
-      <div class="sheet-header">
-        <span>EV Products Spreadsheet</span>
-        <button onclick="closeSheet()">✖</button>
-      </div>
-
-      <iframe
-        src="files/EV_Products_List_2.htm"
-        frameborder="0">
-      </iframe>
-    </div>
-  </div>
 </section>
 
 
@@ -4091,18 +4041,6 @@ function resetSim() {
 
   updateCluster();
   logPanel.innerHTML = logMessages.join('<br>');
-
-function openSheet() {
-  document.getElementById('sheetModal').style.display = 'block';
-  document.body.style.overflow = 'hidden';
-}
-
-function closeSheet() {
-  document.getElementById('sheetModal').style.display = 'none';
-  document.body.style.overflow = '';
-}
-
-
 </script>
 </body>
 </html>
